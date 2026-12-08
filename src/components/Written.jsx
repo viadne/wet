@@ -21,7 +21,7 @@
 
     return <div>
       <a href="/" className="underline absolute left-10 top-10">Back</a>
-      <div className="w-120 text-left">
+      <div className="w-120 text-left font-text">
         <ReactMarkdown >{content}</ReactMarkdown>
       </div>
 

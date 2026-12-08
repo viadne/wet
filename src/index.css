@@ -1,4 +1,13 @@
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:wght@400;700&family=Space+Mono:wght@400;700&display=swap");
 
+@import "tailwindcss";
+
+@theme {
+  --font-title: Palatino Linotype, serif;
+  --font-text: Book Antiqua, sans-serif;
+  --font-accent: "Trebuchet MS", sans-serif;
+  --font-vscode: Consolas, "Courier New", monospace;
+}
 
 :root {
   font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
@@ -7,7 +16,7 @@
 
   color-scheme: light dark;
   color: rgba(255, 255, 255, 0.87);
-  background-color: rgb(14, 14, 18);
+  background-color: rgb(7, 7, 14);
 
   font-synthesis: none;
   text-rendering: optimizeLegibility;
@@ -46,4 +55,3 @@ body {
   }
 }
 
-@import "tailwindcss";

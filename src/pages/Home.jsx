@@ -29,7 +29,7 @@
 
     return <div className="absolute inset-0" onClick={addBit}>
       <div className=' flex flex-col justify-center h-screen items-center' >
-        <p className="my-auto italic">Hi!</p>
+        <p className="my-auto text-[3rem] italic font-title">Hi!</p>
         <div>
           {bitsInfo.map( bit => <BlogImage bit={bit} />)}
         </div>
